@@ -1,0 +1,16 @@
+:root { color-scheme: light dark; --page: #faf7f2; --text: #2b2140; --soft: #655b78; --line: #e2d9e8; --link: #6a2fc0; }
+@media (prefers-color-scheme: dark) { :root { --page: #1a1230; --text: #f3eefb; --soft: #b9aed0; --line: #3a2d58; --link: #f5b942; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.6 ui-rounded, -apple-system, system-ui, sans-serif; }
+main, header, footer { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; gap: 14px; padding-top: 32px; }
+header img { width: 56px; height: 56px; border-radius: 13px; }
+header b { font-size: 20px; }
+nav { display: flex; gap: 18px; }
+h1 { font-size: 34px; line-height: 1.2; margin: 32px 0 8px; }
+h2 { font-size: 21px; margin: 36px 0 6px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+a { color: var(--link); }
+.date, footer { color: var(--soft); font-size: 15px; }
+footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 18px; padding-bottom: 40px; }
